@@ -1,3 +1,4 @@
 Welcome to the AxisFlow wiki!
 
-<img width="507" height="426" alt="_compass" src="https://github.com/user-attachments/assets/44c602e6-15f1-44d6-a991-fa4d50208987" />
+https://github.com/user-attachments/assets/0d526663-821a-4d2e-ae69-dd8ba2a299e4
+
